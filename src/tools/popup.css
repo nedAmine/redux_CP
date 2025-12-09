@@ -1,0 +1,50 @@
+/* Container général du popup */
+.popup-message {
+    position: absolute;
+    padding: 10px 15px;
+    border-radius: 8px;
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 250px;
+    max-width: 300px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    animation: fadeIn 0.2s ease-out;
+    font-family: Arial, sans-serif;
+}
+
+/* Bouton X */
+.popup-close-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    margin-left: auto;
+    opacity: 0.8;
+}
+
+.popup-close-btn:hover {
+    opacity: 1;
+}
+
+/* Styles selon type */
+.popup-primary   { background: #0d6efd; color: #fff; }
+.popup-secondary { background: #6c757d; color: #fff; }
+.popup-success   { background: #198754; color: #fff; }
+.popup-danger    { background: #dc3545; color: #fff; }
+.popup-warning   { background: #ffc107; color: #000; }
+.popup-default   { background: #333; color: #fff; }
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        transform: translateY(-5px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
